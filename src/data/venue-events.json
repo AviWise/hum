@@ -1,469 +1,5 @@
 [
  {
-  "venue": "The Sage",
-  "date": "2026-12-15",
-  "time": "19:00",
-  "title": "Drunk Shakespeare: A Drunk Christmas Carol (21+ Event)",
-  "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7P0Fp",
-  "source": "ticketmaster"
- },
- {
-  "venue": "Union Stage",
-  "date": "2026-12-15",
-  "time": "19:00",
-  "title": "Skilla Baby: The Price of Fame Tour",
-  "img": "https://s1.ticketm.net/dam/a/32f/48c3c51a-f814-4c89-a788-69fa5c55232f_RETINA_PORTRAIT_16_9.jpg",
-  "url": "https://www.unionstagepresents.com/shows/skilla-baby-the-price-of-fame-tour-15-dec",
-  "source": "ticketmaster"
- },
- {
-  "venue": "Warner Theatre",
-  "date": "2026-12-15",
-  "time": "19:00",
-  "title": "The Washington Ballet's Nutcracker",
-  "img": "https://s1.ticketm.net/dam/e/802/b2f7e26c-ac23-416e-a500-2fe98b341802_RETINA_PORTRAIT_3_2.jpg",
-  "url": "https://www.ticketmaster.com/the-washington-ballets-nutcracker-washington-district-of-columbia-12-15-2026/event/150064EFFA2E2E17",
-  "source": "ticketmaster"
- },
- {
-  "venue": "Ford's Theatre",
-  "date": "2026-12-15",
-  "time": "19:00",
-  "title": "A Christmas Carol",
-  "img": "https://s1.ticketm.net/dam/a/ad0/9e298f24-e4c3-4bdf-9cd1-b2cf1058dad0_1364211_RETINA_PORTRAIT_3_2.jpg",
-  "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZOCo",
-  "source": "ticketmaster"
- },
- {
-  "venue": "Ford's Theatre",
-  "date": "2026-12-16",
-  "time": "14:00",
-  "title": "A Christmas Carol",
-  "img": "https://s1.ticketm.net/dam/a/ad0/9e298f24-e4c3-4bdf-9cd1-b2cf1058dad0_1364211_RETINA_PORTRAIT_3_2.jpg",
-  "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZOC3",
-  "source": "ticketmaster"
- },
- {
-  "venue": "Capital One Arena",
-  "date": "2026-12-16",
-  "time": "18:30",
-  "title": "Georgetown Hoyas Men's Basketball v Sacred Heart",
-  "img": "https://s1.ticketm.net/dam/a/f16/5180b7fe-4607-49b2-a16f-8ba047158f16_245861_RETINA_PORTRAIT_16_9.jpg",
-  "url": "https://www.ticketmaster.com/georgetown-hoyas-mens-basketball-v-sacred-washington-district-of-columbia-12-16-2026/event/150064FEA1A97355",
-  "source": "ticketmaster"
- },
- {
-  "venue": "The Sage",
-  "date": "2026-12-16",
-  "time": "19:00",
-  "title": "Drunk Shakespeare: A Drunk Christmas Carol (21+ Event)",
-  "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7P0F9",
-  "source": "ticketmaster"
- },
- {
-  "venue": "9:30 Club",
-  "date": "2026-12-16",
-  "time": "19:00",
-  "title": "Matt Rogers: THIS TIME IT'S *REALLY* CHRISTMAS Tour",
-  "img": "https://s1.ticketm.net/dam/a/eb9/3907ef01-ee19-4e3b-9b80-bc287e2ddeb9_RETINA_PORTRAIT_3_2.jpg",
-  "url": "https://www.ticketmaster.com/matt-rogers-this-time-its-really-washington-district-of-columbia-12-16-2026/event/1500651F9F2B5A63",
-  "source": "ticketmaster"
- },
- {
-  "venue": "Warner Theatre",
-  "date": "2026-12-16",
-  "time": "19:00",
-  "title": "The Washington Ballet's Nutcracker",
-  "img": "https://s1.ticketm.net/dam/e/570/7555fdcf-9ed5-4cdc-bc8e-fd5e84669570_RETINA_PORTRAIT_16_9.jpg",
-  "url": "https://www.ticketmaster.com/the-washington-ballets-nutcracker-washington-district-of-columbia-12-16-2026/event/150064EFFA342E20",
-  "source": "ticketmaster"
- },
- {
-  "venue": "Lisner Auditorium",
-  "date": "2026-12-16",
-  "time": "19:00",
-  "title": "Handel's Messiah",
-  "img": "https://s1.ticketm.net/dam/e/f64/182cf9fc-edb4-4f85-bda0-601c179f4f64_RETINA_PORTRAIT_3_2.jpg",
-  "url": "https://www.ticketmaster.com/handels-messiah-washington-district-of-columbia-12-16-2026/event/15006513A49A80CE",
-  "source": "ticketmaster"
- },
- {
-  "venue": "The National Theatre",
-  "date": "2026-12-16",
-  "time": "19:30",
-  "title": "Hamilton",
-  "img": "https://s1.ticketm.net/dam/a/d7a/6ffed4d3-61d3-44c3-8e63-cc776582fd7a_RETINA_PORTRAIT_3_2.jpg",
-  "url": "https://www.ticketmaster.com/hamilton-washington-district-of-columbia-12-16-2026/event/Z1r9uZrrZCuZ1AvPVfP",
-  "source": "ticketmaster"
- },
- {
-  "venue": "Howard Theatre",
-  "date": "2026-12-16",
-  "time": "20:00",
-  "title": "Key Glock: BIG5 Live!",
-  "img": "https://s1.ticketm.net/dam/a/85a/5a11a714-e729-49d5-b23d-89c187bcf85a_RETINA_PORTRAIT_16_9.jpg",
-  "url": "https://www.ticketweb.com/event/key-glock-big5-live-howard-theatre-tickets/14396914",
-  "price": {
-   "min": 0,
-   "max": 0
-  },
-  "source": "ticketmaster"
- },
- {
-  "venue": "The National Theatre",
-  "date": "2026-12-17",
-  "time": "13:00",
-  "title": "Hamilton",
-  "img": "https://s1.ticketm.net/dam/a/d7a/6ffed4d3-61d3-44c3-8e63-cc776582fd7a_RETINA_PORTRAIT_3_2.jpg",
-  "url": "https://www.ticketmaster.com/hamilton-washington-district-of-columbia-12-17-2026/event/Z1r9uZrrZCuZ1AvPVfw",
-  "source": "ticketmaster"
- },
- {
-  "venue": "Ford's Theatre",
-  "date": "2026-12-17",
-  "time": "14:00",
-  "title": "A Christmas Carol",
-  "img": "https://s1.ticketm.net/dam/a/ad0/9e298f24-e4c3-4bdf-9cd1-b2cf1058dad0_1364211_RETINA_PORTRAIT_3_2.jpg",
-  "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZOC4",
-  "source": "ticketmaster"
- },
- {
-  "venue": "The Sage",
-  "date": "2026-12-17",
-  "time": "19:00",
-  "title": "Drunk Shakespeare: A Drunk Christmas Carol (21+ Event)",
-  "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7P0Fb",
-  "source": "ticketmaster"
- },
- {
-  "venue": "Capital One Arena",
-  "date": "2026-12-17",
-  "time": "19:00",
-  "title": "Capitals vs Red Wings (Caps Holiday Party)",
-  "img": "https://s1.ticketm.net/dam/a/6d4/978a6614-e05a-4ca0-a6bb-b4da3eadb6d4_RETINA_PORTRAIT_16_9.jpg",
-  "url": "https://www.ticketmaster.com/capitals-vs-red-wings-caps-holiday-washington-district-of-columbia-12-17-2026/event/150064F0360FE5FE",
-  "source": "ticketmaster"
- },
- {
-  "venue": "Capital One Arena",
-  "date": "2026-12-17",
-  "time": "19:00",
-  "title": "Washington Capitals VIP Tickets: 12/17/26",
-  "img": "https://s1.ticketm.net/dam/a/6d4/978a6614-e05a-4ca0-a6bb-b4da3eadb6d4_RETINA_PORTRAIT_16_9.jpg",
-  "url": "https://www.gofevo.com/event/Capitals25220260109-1415010116",
-  "source": "ticketmaster"
- },
- {
-  "venue": "Warner Theatre",
-  "date": "2026-12-17",
-  "time": "19:00",
-  "title": "The Washington Ballet's Nutcracker",
-  "img": "https://s1.ticketm.net/dam/e/be2/686700e7-f98e-4d50-8734-0dadcd521be2_RETINA_PORTRAIT_3_2.jpg",
-  "url": "https://www.ticketmaster.com/the-washington-ballets-nutcracker-washington-district-of-columbia-12-17-2026/event/150064EFF3A720C6",
-  "source": "ticketmaster"
- },
- {
-  "venue": "Lisner Auditorium",
-  "date": "2026-12-17",
-  "time": "19:00",
-  "title": "Handel's Messiah",
-  "img": "https://s1.ticketm.net/dam/e/0e4/aa585b9b-025f-45ce-882a-bb5f07eb80e4_RETINA_PORTRAIT_3_2.jpg",
-  "url": "https://www.ticketmaster.com/handels-messiah-washington-district-of-columbia-12-17-2026/event/15006513A49C80D5",
-  "source": "ticketmaster"
- },
- {
-  "venue": "Howard Theatre",
-  "date": "2026-12-17",
-  "time": "20:00",
-  "title": "Club 1BD ft. Durand Bernarr - DC",
-  "img": "https://s1.ticketm.net/dam/a/02b/d4aa13e3-0330-4bae-a297-0965ac7da02b_RETINA_PORTRAIT_16_9.jpg",
-  "url": "https://www.ticketweb.com/event/club-1bd-ft-durand-bernarr-howard-theatre-tickets/14416064",
-  "price": {
-   "min": 107,
-   "max": 107
-  },
-  "source": "ticketmaster"
- },
- {
-  "venue": "Sixth & I",
-  "date": "2026-12-17",
-  "time": "20:00",
-  "title": "Haley Heynderickx",
-  "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAKPa",
-  "source": "ticketmaster"
- },
- {
-  "venue": "The Sage",
-  "date": "2026-12-18",
-  "time": "17:00",
-  "title": "Drunk Shakespeare: A Drunk Christmas Carol (21+ Event)",
-  "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7P0F_",
-  "source": "ticketmaster"
- },
- {
-  "venue": "Warner Theatre",
-  "date": "2026-12-18",
-  "time": "19:00",
-  "title": "The Washington Ballet's Nutcracker",
-  "img": "https://s1.ticketm.net/dam/e/ca0/ffe78c6c-caaa-4617-93e8-e9931c0e1ca0_RETINA_PORTRAIT_16_9.jpg",
-  "url": "https://www.ticketmaster.com/the-washington-ballets-nutcracker-washington-district-of-columbia-12-18-2026/event/150064EE0E062590",
-  "source": "ticketmaster"
- },
- {
-  "venue": "Capital One Arena",
-  "date": "2026-12-18",
-  "time": "19:00",
-  "title": "Wizards VIP Packages: 12/18/2026",
-  "img": "https://s1.ticketm.net/dam/a/120/d05753bc-fa2b-4253-9a38-4b4d41a04120_1339611_RETINA_PORTRAIT_16_9.jpg",
-  "url": "https://www.gofevo.com/event/Wizards25220250918-15282603315",
-  "source": "ticketmaster"
- },
- {
-  "venue": "Capital One Arena",
-  "date": "2026-12-18",
-  "time": "19:00",
-  "title": "Wizards v Knicks",
-  "img": "https://s1.ticketm.net/dam/a/120/d05753bc-fa2b-4253-9a38-4b4d41a04120_1339611_RETINA_PORTRAIT_16_9.jpg",
-  "url": "https://www.ticketmaster.com/wizards-v-knicks-washington-district-of-columbia-12-18-2026/event/15006505D830A1DB",
-  "source": "ticketmaster"
- },
- {
-  "venue": "The National Theatre",
-  "date": "2026-12-18",
-  "time": "19:00",
-  "title": "Hamilton",
-  "img": "https://s1.ticketm.net/dam/a/d7a/6ffed4d3-61d3-44c3-8e63-cc776582fd7a_RETINA_PORTRAIT_3_2.jpg",
-  "url": "https://www.ticketmaster.com/hamilton-washington-district-of-columbia-12-18-2026/event/Z1r9uZrrZCuZ1AvPVfV",
-  "source": "ticketmaster"
- },
- {
-  "venue": "9:30 Club",
-  "date": "2026-12-18",
-  "time": "19:00",
-  "title": "Ripe",
-  "img": "https://s1.ticketm.net/dam/a/7aa/2f21c5af-711a-41da-bb63-62c55e6e37aa_RETINA_PORTRAIT_3_2.jpg",
-  "url": "https://www.ticketmaster.com/ripe-washington-district-of-columbia-12-18-2026/event/1500654996DA65DD",
-  "source": "ticketmaster"
- },
- {
-  "venue": "Lisner Auditorium",
-  "date": "2026-12-18",
-  "time": "19:30",
-  "title": "A Candlelight Christmas",
-  "img": "https://s1.ticketm.net/dam/e/0d5/417f15c6-8983-4a2b-a654-fcef75ebf0d5_RETINA_PORTRAIT_16_9.jpg",
-  "url": "https://www.ticketmaster.com/a-candlelight-christmas-washington-district-of-columbia-12-18-2026/event/150064EDD0C7B1B8",
-  "source": "ticketmaster"
- },
- {
-  "venue": "Ford's Theatre",
-  "date": "2026-12-18",
-  "time": "19:30",
-  "title": "A Christmas Carol",
-  "img": "https://s1.ticketm.net/dam/a/ad0/9e298f24-e4c3-4bdf-9cd1-b2cf1058dad0_1364211_RETINA_PORTRAIT_3_2.jpg",
-  "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZOCp",
-  "source": "ticketmaster"
- },
- {
-  "venue": "The Comedy Loft of DC",
-  "date": "2026-12-18",
-  "time": "19:30",
-  "title": "Ahamed Weinberg",
-  "img": "https://s1.ticketm.net/dam/a/9c8/c27cf5cc-a952-4d01-aab2-f1c8a6da19c8_RETINA_PORTRAIT_16_9.jpg",
-  "url": "https://www.ticketmaster.com/event/Z7r9jZ1A704FA",
-  "source": "ticketmaster"
- },
- {
-  "venue": "Lincoln Theatre",
-  "date": "2026-12-18",
-  "time": "20:00",
-  "title": "ANDREW DEERIN'S CHRISTMAS SPECTACULAR",
-  "img": "https://s1.ticketm.net/dam/e/c51/f6450cc0-0336-4b23-b743-bf44387edc51_RETINA_PORTRAIT_16_9.jpg",
-  "url": "https://www.ticketmaster.com/andrew-deerins-christmas-spectacular-washington-district-of-columbia-12-18-2026/event/1500654EF5ACDE2D",
-  "source": "ticketmaster"
- },
- {
-  "venue": "Echostage",
-  "date": "2026-12-18",
-  "time": "22:00",
-  "title": "Tape B (Night 1)",
-  "img": "https://s1.ticketm.net/dam/a/898/3d14a6d9-9c23-4c84-914c-7a9557f4d898_RETINA_PORTRAIT_3_2.jpg",
-  "url": "https://www.ticketmaster.com/tape-b-night-1-washington-district-of-columbia-12-18-2026/event/150065532090E2B0",
-  "source": "ticketmaster"
- },
- {
-  "venue": "Capital One Arena",
-  "date": "2026-12-19",
-  "time": "12:00",
-  "title": "Georgetown Hoyas Men's Basketball v Seton Hall",
-  "img": "https://s1.ticketm.net/dam/a/f16/5180b7fe-4607-49b2-a16f-8ba047158f16_245861_RETINA_PORTRAIT_16_9.jpg",
-  "url": "https://www.ticketmaster.com/georgetown-hoyas-mens-basketball-v-seton-washington-district-of-columbia-12-19-2026/event/15006532ABDFA5E4",
-  "source": "ticketmaster"
- },
- {
-  "venue": "The National Theatre",
-  "date": "2026-12-19",
-  "time": "13:00",
-  "title": "Hamilton",
-  "img": "https://s1.ticketm.net/dam/a/d7a/6ffed4d3-61d3-44c3-8e63-cc776582fd7a_RETINA_PORTRAIT_3_2.jpg",
-  "url": "https://www.ticketmaster.com/hamilton-washington-district-of-columbia-12-19-2026/event/Z1r9uZrrZCuZ1AvPVfg",
-  "source": "ticketmaster"
- },
- {
-  "venue": "Warner Theatre",
-  "date": "2026-12-19",
-  "time": "14:00",
-  "title": "The Washington Ballet's Nutcracker",
-  "img": "https://s1.ticketm.net/dam/e/6da/4ed3130f-09a9-4f54-957d-c15805b7b6da_RETINA_PORTRAIT_16_9.jpg",
-  "url": "https://www.ticketmaster.com/the-washington-ballets-nutcracker-washington-district-of-columbia-12-19-2026/event/150064EE0E0925A2",
-  "source": "ticketmaster"
- },
- {
-  "venue": "Ford's Theatre",
-  "date": "2026-12-19",
-  "time": "14:00",
-  "title": "A Christmas Carol",
-  "img": "https://s1.ticketm.net/dam/a/ad0/9e298f24-e4c3-4bdf-9cd1-b2cf1058dad0_1364211_RETINA_PORTRAIT_3_2.jpg",
-  "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZOC9",
-  "source": "ticketmaster"
- },
- {
-  "venue": "The Sage",
-  "date": "2026-12-19",
-  "time": "15:00",
-  "title": "Drunk Shakespeare: A Drunk Christmas Carol (21+ Event)",
-  "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7P0Fx",
-  "source": "ticketmaster"
- },
- {
-  "venue": "Lisner Auditorium",
-  "date": "2026-12-19",
-  "time": "15:00",
-  "title": "A Candlelight Christmas",
-  "img": "https://s1.ticketm.net/dam/e/c1b/9c4addd7-de06-4198-b3bd-8f57ee7c9c1b_RETINA_PORTRAIT_16_9.jpg",
-  "url": "https://www.ticketmaster.com/a-candlelight-christmas-washington-district-of-columbia-12-19-2026/event/150064EDD0CAB1C5",
-  "source": "ticketmaster"
- },
- {
-  "venue": "Capital One Arena",
-  "date": "2026-12-19",
-  "time": "19:00",
-  "title": "Capitals vs Blues (Caps Holiday Party)",
-  "img": "https://s1.ticketm.net/dam/a/6d4/978a6614-e05a-4ca0-a6bb-b4da3eadb6d4_RETINA_PORTRAIT_16_9.jpg",
-  "url": "https://www.ticketmaster.com/capitals-vs-blues-caps-holiday-party-washington-district-of-columbia-12-19-2026/event/150064F03613E60E",
-  "source": "ticketmaster"
- },
- {
-  "venue": "Lincoln Theatre",
-  "date": "2026-12-19",
-  "time": "19:00",
-  "title": "ZARNA GARG: MILLION DOLLAR EXCUSES",
-  "img": "https://s1.ticketm.net/dam/a/ffa/73736fbc-224f-4abd-aa98-568d88c80ffa_RETINA_PORTRAIT_3_2.jpg",
-  "url": "https://www.ticketmaster.com/zarna-garg-million-dollar-excuses-washington-district-of-columbia-12-19-2026/event/1500648E18D42694",
-  "source": "ticketmaster"
- },
- {
-  "venue": "The Atlantis",
-  "date": "2026-12-19",
-  "time": "19:00",
-  "title": "Thee Sinseers: Love Stories Tour",
-  "img": "https://s1.ticketm.net/dam/a/d64/60864546-4721-4e39-8443-da6be7dddd64_RETINA_PORTRAIT_16_9.jpg",
-  "url": "https://www.ticketmaster.com/thee-sinseers-love-stories-tour-washington-district-of-columbia-12-19-2026/event/15006504940C496C",
-  "source": "ticketmaster"
- },
- {
-  "venue": "The Comedy Loft of DC",
-  "date": "2026-12-19",
-  "time": "19:30",
-  "title": "Ahamed Weinberg",
-  "img": "https://s1.ticketm.net/dam/a/9c8/c27cf5cc-a952-4d01-aab2-f1c8a6da19c8_RETINA_PORTRAIT_16_9.jpg",
-  "url": "https://www.ticketmaster.com/event/Z7r9jZ1A704Fd",
-  "source": "ticketmaster"
- },
- {
-  "venue": "9:30 Club",
-  "date": "2026-12-19",
-  "time": "20:00",
-  "title": "Thievery Corporation",
-  "img": "https://s1.ticketm.net/dam/e/f78/d2b34aa3-ed69-4f69-bb28-d100f541ef78_RETINA_PORTRAIT_3_2.jpg",
-  "url": "https://www.ticketmaster.com/thievery-corporation-washington-district-of-columbia-12-19-2026/event/1500652FC23EA281",
-  "source": "ticketmaster"
- },
- {
-  "venue": "Howard Theatre",
-  "date": "2026-12-19",
-  "time": "20:00",
-  "title": "Chad Frick",
-  "img": "https://i.ticketweb.com/i/00/13/04/50/64_Edp.jpg?v=5",
-  "url": "https://www.ticketweb.com/event/chad-frick-howard-theatre-tickets/14328834",
-  "price": {
-   "min": 28,
-   "max": 28
-  },
-  "source": "ticketmaster"
- },
- {
-  "venue": "Echostage",
-  "date": "2026-12-19",
-  "time": "22:00",
-  "title": "Tape B (2-Night Pass)",
-  "img": "https://s1.ticketm.net/dam/a/898/3d14a6d9-9c23-4c84-914c-7a9557f4d898_RETINA_PORTRAIT_3_2.jpg",
-  "url": "https://www.ticketmaster.com/tape-b-2night-pass-washington-district-of-columbia-12-19-2026/event/150065532872E89B",
-  "source": "ticketmaster"
- },
- {
-  "venue": "Warner Theatre",
-  "date": "2026-12-20",
-  "time": "13:00",
-  "title": "The Washington Ballet's Nutcracker",
-  "img": "https://s1.ticketm.net/dam/e/a87/2c287b58-1063-45f4-bd19-4e1cfd977a87_RETINA_PORTRAIT_16_9.jpg",
-  "url": "https://www.ticketmaster.com/the-washington-ballets-nutcracker-washington-district-of-columbia-12-20-2026/event/150064EE0E0D25B5",
-  "source": "ticketmaster"
- },
- {
-  "venue": "The National Theatre",
-  "date": "2026-12-20",
-  "time": "13:00",
-  "title": "Hamilton",
-  "img": "https://s1.ticketm.net/dam/a/d7a/6ffed4d3-61d3-44c3-8e63-cc776582fd7a_RETINA_PORTRAIT_3_2.jpg",
-  "url": "https://www.ticketmaster.com/hamilton-washington-district-of-columbia-12-20-2026/event/Z1r9uZrrZCuZ1AvPVfU",
-  "source": "ticketmaster"
- },
- {
-  "venue": "Ford's Theatre",
-  "date": "2026-12-20",
-  "time": "14:00",
-  "title": "A Christmas Carol",
-  "img": "https://s1.ticketm.net/dam/a/ad0/9e298f24-e4c3-4bdf-9cd1-b2cf1058dad0_1364211_RETINA_PORTRAIT_3_2.jpg",
-  "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZOC_",
-  "source": "ticketmaster"
- },
- {
-  "venue": "The Sage",
-  "date": "2026-12-20",
-  "time": "15:00",
-  "title": "Drunk Shakespeare: A Drunk Christmas Carol (21+ Event)",
-  "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7P0FJ",
-  "source": "ticketmaster"
- },
- {
-  "venue": "The Comedy Loft of DC",
-  "date": "2026-12-20",
-  "time": "18:00",
-  "title": "Ahamed Weinberg",
-  "img": "https://s1.ticketm.net/dam/a/9c8/c27cf5cc-a952-4d01-aab2-f1c8a6da19c8_RETINA_PORTRAIT_16_9.jpg",
-  "url": "https://www.ticketmaster.com/event/Z7r9jZ1A704F7",
-  "source": "ticketmaster"
- },
- {
-  "venue": "9:30 Club",
-  "date": "2026-12-20",
-  "time": "20:00",
-  "title": "Thievery Corporation",
-  "img": "https://s1.ticketm.net/dam/e/37b/c316874b-bd7c-4f12-8217-f27075e8737b_RETINA_PORTRAIT_16_9.jpg",
-  "url": "https://www.ticketmaster.com/thievery-corporation-washington-district-of-columbia-12-20-2026/event/150065426BD13221",
-  "source": "ticketmaster"
- },
- {
   "venue": "Capital One Arena",
   "date": "2026-12-21",
   "time": "18:30",
@@ -1010,7 +546,7 @@
   "date": "2027-01-01",
   "time": "20:00",
   "title": "New Year's Comedy Jam",
-  "img": "https://s1.ticketm.net/dbimages/490658a.jpg",
+  "img": "https://s1.ticketm.net/dam/e/9dd/054421bc-9fab-430a-a1cb-b4f05c94d9dd_RETINA_PORTRAIT_3_2.jpg",
   "url": "https://www.ticketmaster.com/new-years-comedy-jam-washington-district-of-columbia-01-01-2027/event/15006566A95055A1",
   "source": "ticketmaster"
  },
@@ -1193,6 +729,14 @@
   "source": "ticketmaster"
  },
  {
+  "venue": "The Sage",
+  "date": "2027-01-07",
+  "time": "19:00",
+  "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+  "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6e4",
+  "source": "ticketmaster"
+ },
+ {
   "venue": "Capital One Arena",
   "date": "2027-01-07",
   "time": "19:00",
@@ -1220,12 +764,11 @@
   "source": "ticketmaster"
  },
  {
-  "venue": "The Anthem",
-  "date": "2027-01-07",
-  "time": "20:00",
-  "title": "DC Flight Season Ticket Deposit",
-  "img": "https://s1.ticketm.net/dam/a/5b4/229048bd-08d4-4d9c-8203-e5b20b5de5b4_RETINA_PORTRAIT_16_9.jpg",
-  "url": "https://www.ticketmaster.com/dc-flight-season-ticket-deposit-washington-district-of-columbia-01-07-2027/event/15006532E1B03F1E",
+  "venue": "The Sage",
+  "date": "2027-01-08",
+  "time": "19:00",
+  "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+  "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6ep",
   "source": "ticketmaster"
  },
  {
@@ -1305,6 +848,14 @@
   "source": "ticketmaster"
  },
  {
+  "venue": "The Sage",
+  "date": "2027-01-09",
+  "time": "17:00",
+  "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+  "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6eb",
+  "source": "ticketmaster"
+ },
+ {
   "venue": "DC Improv",
   "date": "2027-01-09",
   "time": "18:30",
@@ -1363,6 +914,14 @@
   "source": "ticketmaster"
  },
  {
+  "venue": "The Sage",
+  "date": "2027-01-10",
+  "time": "17:00",
+  "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+  "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk67v",
+  "source": "ticketmaster"
+ },
+ {
   "venue": "Howard Theatre",
   "date": "2027-01-10",
   "time": "20:00",
@@ -1412,6 +971,14 @@
   "source": "ticketmaster"
  },
  {
+  "venue": "The Sage",
+  "date": "2027-01-12",
+  "time": "19:00",
+  "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+  "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk67e",
+  "source": "ticketmaster"
+ },
+ {
   "venue": "Capital One Arena",
   "date": "2027-01-12",
   "time": "19:00",
@@ -1439,12 +1006,28 @@
   "source": "ticketmaster"
  },
  {
+  "venue": "The Sage",
+  "date": "2027-01-13",
+  "time": "19:00",
+  "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+  "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk67d",
+  "source": "ticketmaster"
+ },
+ {
   "venue": "The National Theatre",
   "date": "2027-01-13",
   "time": "19:00",
   "title": "Hamilton",
   "img": "https://s1.ticketm.net/dam/a/d7a/6ffed4d3-61d3-44c3-8e63-cc776582fd7a_RETINA_PORTRAIT_3_2.jpg",
   "url": "https://www.ticketmaster.com/hamilton-washington-district-of-columbia-01-13-2027/event/Z1r9uZrrZCuZ1AvPMvF",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "The Sage",
+  "date": "2027-01-14",
+  "time": "19:00",
+  "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+  "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk677",
   "source": "ticketmaster"
  },
  {
@@ -1475,6 +1058,14 @@
   "source": "ticketmaster"
  },
  {
+  "venue": "The Sage",
+  "date": "2027-01-15",
+  "time": "19:00",
+  "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+  "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk67A",
+  "source": "ticketmaster"
+ },
+ {
   "venue": "9:30 Club",
   "date": "2027-01-15",
   "time": "19:00",
@@ -1502,6 +1093,16 @@
   "source": "ticketmaster"
  },
  {
+  "venue": "The Anthem",
+  "date": "2027-01-15",
+  "time": "20:00",
+  "title": "Vegas Thrill At DC Flight",
+  "img": "https://s1.ticketm.net/dam/a/5b4/229048bd-08d4-4d9c-8203-e5b20b5de5b4_RETINA_PORTRAIT_16_9.jpg",
+  "url": "https://www.ticketmaster.com/vegas-thrill-at-dc-flight-washington-district-of-columbia-01-15-2027/event/15006589DC339E8B",
+  "status": "offsale",
+  "source": "ticketmaster"
+ },
+ {
   "venue": "Warner Theatre",
   "date": "2027-01-15",
   "time": "20:00",
@@ -1517,6 +1118,14 @@
   "title": "Hamilton",
   "img": "https://s1.ticketm.net/dam/a/d7a/6ffed4d3-61d3-44c3-8e63-cc776582fd7a_RETINA_PORTRAIT_3_2.jpg",
   "url": "https://www.ticketmaster.com/hamilton-washington-district-of-columbia-01-16-2027/event/Z1r9uZrrZCuZ1AvPMvw",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "The Sage",
+  "date": "2027-01-16",
+  "time": "17:00",
+  "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+  "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk676",
   "source": "ticketmaster"
  },
  {
@@ -1601,6 +1210,14 @@
   "source": "ticketmaster"
  },
  {
+  "venue": "The Sage",
+  "date": "2027-01-17",
+  "time": "17:00",
+  "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+  "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk678",
+  "source": "ticketmaster"
+ },
+ {
   "venue": "9:30 Club",
   "date": "2027-01-17",
   "time": "19:00",
@@ -1634,6 +1251,14 @@
   "title": "Wizards v Celtics",
   "img": "https://s1.ticketm.net/dam/a/120/d05753bc-fa2b-4253-9a38-4b4d41a04120_1339611_RETINA_PORTRAIT_16_9.jpg",
   "url": "https://www.ticketmaster.com/wizards-v-celtics-washington-district-of-columbia-01-18-2027/event/15006505D865A21F",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "The Sage",
+  "date": "2027-01-19",
+  "time": "19:00",
+  "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+  "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk67o",
   "source": "ticketmaster"
  },
  {
@@ -1673,6 +1298,14 @@
   "source": "ticketmaster"
  },
  {
+  "venue": "The Sage",
+  "date": "2027-01-20",
+  "time": "19:00",
+  "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+  "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk673",
+  "source": "ticketmaster"
+ },
+ {
   "venue": "The National Theatre",
   "date": "2027-01-20",
   "time": "19:00",
@@ -1682,12 +1315,30 @@
   "source": "ticketmaster"
  },
  {
+  "venue": "The Sage",
+  "date": "2027-01-21",
+  "time": "19:00",
+  "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+  "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk67f",
+  "source": "ticketmaster"
+ },
+ {
   "venue": "The National Theatre",
   "date": "2027-01-21",
   "time": "19:00",
   "title": "Hamilton",
   "img": "https://s1.ticketm.net/dam/a/d7a/6ffed4d3-61d3-44c3-8e63-cc776582fd7a_RETINA_PORTRAIT_3_2.jpg",
   "url": "https://www.ticketmaster.com/hamilton-washington-district-of-columbia-01-21-2027/event/Z1r9uZrrZCuZ1AvPMv4",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "Echostage",
+  "date": "2027-01-21",
+  "time": "21:00",
+  "title": "The Chainsmokers",
+  "img": "https://s1.ticketm.net/dam/a/4b2/3bb30831-a8a4-440d-88d4-2ab889eb24b2_RETINA_PORTRAIT_16_9.jpg",
+  "url": "https://www.ticketmaster.com/the-chainsmokers-washington-district-of-columbia-01-21-2027/event/15006594C2F76AA3",
+  "status": "offsale",
   "source": "ticketmaster"
  },
  {
@@ -1715,6 +1366,14 @@
   "title": "The DMV's Ultimate '00s Live Band Dance Party ft. So Fetch",
   "img": "https://s1.ticketm.net/dam/a/178/2aed69e2-bc5b-4148-9d68-208048bdf178_1586631_RETINA_PORTRAIT_16_9.jpg",
   "url": "https://www.ticketmaster.com/the-dmvs-ultimate-00s-live-band-washington-district-of-columbia-01-22-2027/event/15006581C95E7969",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "The Sage",
+  "date": "2027-01-22",
+  "time": "19:00",
+  "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+  "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk674",
   "source": "ticketmaster"
  },
  {
@@ -1799,6 +1458,14 @@
   "source": "ticketmaster"
  },
  {
+  "venue": "The Sage",
+  "date": "2027-01-23",
+  "time": "17:00",
+  "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+  "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk679",
+  "source": "ticketmaster"
+ },
+ {
   "venue": "Capital One Arena",
   "date": "2027-01-23",
   "time": "18:00",
@@ -1863,12 +1530,379 @@
   "source": "ticketmaster"
  },
  {
+  "venue": "The Sage",
+  "date": "2027-01-24",
+  "time": "17:00",
+  "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+  "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk67O",
+  "source": "ticketmaster"
+ },
+ {
   "venue": "The Atlantis",
   "date": "2027-01-24",
   "time": "18:30",
   "title": "Hans Williams",
   "img": "https://s1.ticketm.net/dam/e/ccb/de3fcd38-6c81-47f0-928b-a73057abbccb_RETINA_PORTRAIT_16_9.jpg",
   "url": "https://www.ticketmaster.com/hans-williams-washington-district-of-columbia-01-24-2027/event/15006542B059E13A",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "The Fillmore Silver Spring",
+  "date": "2027-01-25",
+  "time": "20:00",
+  "title": "WONHO 2027 WORLD TOUR : NOCHE",
+  "img": "https://s1.ticketm.net/dam/a/a7a/9ce790fc-3fb3-41ea-953b-7f6840da7a7a_RETINA_PORTRAIT_3_2.jpg",
+  "url": "https://www.ticketmaster.com/wonho-2027-world-tour-noche-silver-spring-maryland-01-25-2027/event/15006565E4179B2C",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "The Sage",
+  "date": "2027-01-26",
+  "time": "19:00",
+  "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+  "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk67-",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "The National Theatre",
+  "date": "2027-01-26",
+  "time": "19:00",
+  "title": "Hamilton",
+  "img": "https://s1.ticketm.net/dam/a/d7a/6ffed4d3-61d3-44c3-8e63-cc776582fd7a_RETINA_PORTRAIT_3_2.jpg",
+  "url": "https://www.ticketmaster.com/hamilton-washington-district-of-columbia-01-26-2027/event/Z1r9uZrrZCuZ1AvPMv_",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "Capital One Arena",
+  "date": "2027-01-26",
+  "time": "20:00",
+  "title": "Georgetown Hoyas Men's Basketball v Connecticut",
+  "img": "https://s1.ticketm.net/dam/a/f16/5180b7fe-4607-49b2-a16f-8ba047158f16_245861_RETINA_PORTRAIT_16_9.jpg",
+  "url": "https://www.ticketmaster.com/georgetown-hoyas-mens-basketball-v-connecticut-washington-district-of-columbia-01-26-2027/event/15006532A1058CE2",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "The Sage",
+  "date": "2027-01-27",
+  "time": "19:00",
+  "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+  "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk67x",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "The National Theatre",
+  "date": "2027-01-27",
+  "time": "19:00",
+  "title": "Hamilton",
+  "img": "https://s1.ticketm.net/dam/a/d7a/6ffed4d3-61d3-44c3-8e63-cc776582fd7a_RETINA_PORTRAIT_3_2.jpg",
+  "url": "https://www.ticketmaster.com/hamilton-washington-district-of-columbia-01-27-2027/event/Z1r9uZrrZCuZ1AvPMvO",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "The Sage",
+  "date": "2027-01-28",
+  "time": "19:00",
+  "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+  "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk67N",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "Capital One Arena",
+  "date": "2027-01-28",
+  "time": "19:00",
+  "title": "Wizards VIP Packages: 1/28/2027",
+  "img": "https://s1.ticketm.net/dam/a/120/d05753bc-fa2b-4253-9a38-4b4d41a04120_1339611_RETINA_PORTRAIT_16_9.jpg",
+  "url": "https://www.gofevo.com/event/Wizards25220250918-15282603327",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "The Fillmore Silver Spring",
+  "date": "2027-01-28",
+  "time": "19:00",
+  "title": "Peter Antoniou: Brain Teaser",
+  "img": "https://s1.ticketm.net/dam/a/bd5/adb29c86-51da-46b8-8f68-5cd7144a4bd5_RETINA_PORTRAIT_3_2.jpg",
+  "url": "https://www.ticketmaster.com/peter-antoniou-brain-teaser-silver-spring-maryland-01-28-2027/event/15006533153A9897",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "Capital One Arena",
+  "date": "2027-01-28",
+  "time": "19:00",
+  "title": "Wizards v Kings",
+  "img": "https://s1.ticketm.net/dam/a/120/d05753bc-fa2b-4253-9a38-4b4d41a04120_1339611_RETINA_PORTRAIT_16_9.jpg",
+  "url": "https://www.ticketmaster.com/wizards-v-kings-washington-district-of-columbia-01-28-2027/event/15006505D86AA228",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "The National Theatre",
+  "date": "2027-01-28",
+  "time": "19:00",
+  "title": "Hamilton",
+  "img": "https://s1.ticketm.net/dam/a/d7a/6ffed4d3-61d3-44c3-8e63-cc776582fd7a_RETINA_PORTRAIT_3_2.jpg",
+  "url": "https://www.ticketmaster.com/hamilton-washington-district-of-columbia-01-28-2027/event/Z1r9uZrrZCuZ1AvPMv-",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "The Anthem",
+  "date": "2027-01-28",
+  "time": "20:00",
+  "title": "Giggly Squad: The Gehls Gehl Tour",
+  "img": "https://s1.ticketm.net/dam/a/44d/39734d5a-9a35-4b6c-b492-0026e295044d_RETINA_PORTRAIT_16_9.jpg",
+  "url": "https://www.ticketmaster.com/giggly-squad-the-gehls-gehl-tour-washington-district-of-columbia-01-28-2027/event/15006547AD4B6C7D",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "Lincoln Theatre",
+  "date": "2027-01-29",
+  "time": "18:30",
+  "title": "Jessica Kirson",
+  "img": "https://s1.ticketm.net/dam/a/61e/6a3c4cc4-f3e5-4106-bf6a-8a7833cd061e_RETINA_PORTRAIT_3_2.jpg",
+  "url": "https://www.ticketmaster.com/jessica-kirson-washington-district-of-columbia-01-29-2027/event/150064EF940267AB",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "The Sage",
+  "date": "2027-01-29",
+  "time": "19:00",
+  "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+  "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk670",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "The National Theatre",
+  "date": "2027-01-29",
+  "time": "19:00",
+  "title": "Hamilton",
+  "img": "https://s1.ticketm.net/dam/a/d7a/6ffed4d3-61d3-44c3-8e63-cc776582fd7a_RETINA_PORTRAIT_3_2.jpg",
+  "url": "https://www.ticketmaster.com/hamilton-washington-district-of-columbia-01-29-2027/event/Z1r9uZrrZCuZ1AvPMvx",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "Warner Theatre",
+  "date": "2027-01-29",
+  "time": "19:30",
+  "title": "Alvin Ailey American Dance Theater",
+  "img": "https://s1.ticketm.net/dam/a/253/c7ab6bab-e194-44d5-8a31-15d2ccf68253_RETINA_PORTRAIT_16_9.jpg",
+  "url": "https://www.ticketmaster.com/alvin-ailey-american-dance-theater-washington-district-of-columbia-01-29-2027/event/15006532B340B503",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "Howard Theatre",
+  "date": "2027-01-29",
+  "time": "20:00",
+  "title": "Premo Rice - Another Night at the Chateau Live In Concert",
+  "img": "https://i.ticketweb.com/i/00/13/03/61/34_Edp.jpg?v=12",
+  "url": "https://www.ticketweb.com/event/premo-rice-another-howard-theatre-tickets/14319584",
+  "price": {
+   "min": 50,
+   "max": 97
+  },
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "The Fillmore Silver Spring",
+  "date": "2027-01-29",
+  "time": "20:00",
+  "title": "ALEXANDRA KAY - THE ONE WOMAN SHOW",
+  "img": "https://s1.ticketm.net/dam/a/b2d/4e494fef-d2cc-432e-b11c-2b94e86c5b2d_RETINA_PORTRAIT_3_2.jpg",
+  "url": "https://www.ticketmaster.com/alexandra-kay-the-one-woman-show-silver-spring-maryland-01-29-2027/event/1500655A206FD744",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "9:30 Club",
+  "date": "2027-01-29",
+  "time": "20:00",
+  "title": "TopHouse",
+  "img": "https://s1.ticketm.net/dam/a/5f9/f37589eb-8db4-4d3d-949b-e8e2245a85f9_RETINA_PORTRAIT_3_2.jpg",
+  "url": "https://www.ticketmaster.com/tophouse-washington-district-of-columbia-01-29-2027/event/1500652990CC4E5B",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "Capital One Arena",
+  "date": "2027-01-30",
+  "time": "13:00",
+  "title": "Monster Jam",
+  "img": "https://s1.ticketm.net/dam/a/648/bee96ceb-7d32-4b5d-bb15-6a8615501648_RETINA_PORTRAIT_16_9.jpg",
+  "url": "https://www.ticketmaster.com/monster-jam-washington-district-of-columbia-01-30-2027/event/150062EB9E7E2CD1",
+  "status": "rescheduled",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "The National Theatre",
+  "date": "2027-01-30",
+  "time": "13:00",
+  "title": "Hamilton",
+  "img": "https://s1.ticketm.net/dam/a/d7a/6ffed4d3-61d3-44c3-8e63-cc776582fd7a_RETINA_PORTRAIT_3_2.jpg",
+  "url": "https://www.ticketmaster.com/hamilton-washington-district-of-columbia-01-30-2027/event/Z1r9uZrrZCuZ1AvPMvU",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "Warner Theatre",
+  "date": "2027-01-30",
+  "time": "14:00",
+  "title": "Alvin Ailey American Dance Theater",
+  "img": "https://s1.ticketm.net/dam/a/253/c7ab6bab-e194-44d5-8a31-15d2ccf68253_RETINA_PORTRAIT_16_9.jpg",
+  "url": "https://www.ticketmaster.com/alvin-ailey-american-dance-theater-washington-district-of-columbia-01-30-2027/event/15006532B343B508",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "The Sage",
+  "date": "2027-01-30",
+  "time": "17:00",
+  "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+  "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk67J",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "The Atlantis",
+  "date": "2027-01-30",
+  "time": "19:00",
+  "title": "J. Roddy Walston and the Automatic Band",
+  "img": "https://s1.ticketm.net/dam/e/5b9/5217e6e1-3555-4532-8d17-f7b5117ee5b9_RETINA_PORTRAIT_16_9.jpg",
+  "url": "https://www.ticketmaster.com/j-roddy-walston-and-the-automatic-washington-district-of-columbia-01-30-2027/event/15006562FD5CA289",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "The Anthem",
+  "date": "2027-01-30",
+  "time": "19:30",
+  "title": "Grace Potter & The Trespassers",
+  "img": "https://s1.ticketm.net/dam/e/935/9a2ce4b6-a804-4b66-a75c-c51683d40935_RETINA_PORTRAIT_3_2.jpg",
+  "url": "https://www.ticketmaster.com/grace-potter-the-trespassers-washington-district-of-columbia-01-30-2027/event/15006566B96668B5",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "The Fillmore Silver Spring",
+  "date": "2027-01-30",
+  "time": "20:00",
+  "title": "DJ Meredith Marks - YOU. CAN. DANCE. Tour",
+  "img": "https://s1.ticketm.net/dam/a/5ae/0abc525e-a070-4f17-8eb5-abc3214505ae_RETINA_PORTRAIT_3_2.jpg",
+  "url": "https://www.ticketmaster.com/dj-meredith-marks-you-can-dance-silver-spring-maryland-01-30-2027/event/15006529F4D8FBCA",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "9:30 Club",
+  "date": "2027-01-30",
+  "time": "21:00",
+  "title": "Can't Feel My Face: 2010s Dance Party",
+  "img": "https://s1.ticketm.net/dam/a/8f3/7e8c105e-d14b-42fa-a50a-a2f3f75848f3_1829431_RETINA_PORTRAIT_16_9.jpg",
+  "url": "https://www.ticketmaster.com/cant-feel-my-face-2010s-dance-washington-district-of-columbia-01-30-2027/event/1500658486633085",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "Echostage",
+  "date": "2027-01-30",
+  "time": "22:00",
+  "title": "Twinsick",
+  "img": "https://s1.ticketm.net/dam/a/d81/d542690d-534c-4cf5-af96-e03917c4dd81_RETINA_PORTRAIT_16_9.jpg",
+  "url": "https://www.ticketmaster.com/twinsick-washington-district-of-columbia-01-30-2027/event/150065300F7F97AA",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "Warner Theatre",
+  "date": "2027-01-31",
+  "time": "13:00",
+  "title": "Alvin Ailey American Dance Theater",
+  "img": "https://s1.ticketm.net/dam/a/253/c7ab6bab-e194-44d5-8a31-15d2ccf68253_RETINA_PORTRAIT_16_9.jpg",
+  "url": "https://www.ticketmaster.com/alvin-ailey-american-dance-theater-washington-district-of-columbia-01-31-2027/event/15006532B34AB521",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "Capital One Arena",
+  "date": "2027-01-31",
+  "time": "13:00",
+  "title": "Monster Jam",
+  "img": "https://s1.ticketm.net/dam/a/648/bee96ceb-7d32-4b5d-bb15-6a8615501648_RETINA_PORTRAIT_16_9.jpg",
+  "url": "https://www.ticketmaster.com/monster-jam-washington-district-of-columbia-01-31-2027/event/150062EB9E862CE9",
+  "status": "rescheduled",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "The National Theatre",
+  "date": "2027-01-31",
+  "time": "13:00",
+  "title": "Hamilton",
+  "img": "https://s1.ticketm.net/dam/a/d7a/6ffed4d3-61d3-44c3-8e63-cc776582fd7a_RETINA_PORTRAIT_3_2.jpg",
+  "url": "https://www.ticketmaster.com/hamilton-washington-district-of-columbia-01-31-2027/event/Z1r9uZrrZCuZ1AvPMvM",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "Sixth & I",
+  "date": "2027-01-31",
+  "time": "15:00",
+  "title": "Gary Gulman's 7th Hour: An All-New Standup Show",
+  "img": "https://s1.ticketm.net/dam/a/99f/d7f5da23-46f2-48dd-a99f-e105f1cf199f_RETINA_PORTRAIT_3_2.jpg",
+  "url": "https://www.sixthandi.org/event/gary-gulmans-7th-hour-early-show/",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "The Sage",
+  "date": "2027-01-31",
+  "time": "17:00",
+  "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+  "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk67t",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "The Fillmore Silver Spring",
+  "date": "2027-01-31",
+  "time": "20:00",
+  "title": "Broadway Does Punk",
+  "img": "https://s1.ticketm.net/dam/a/35b/608df499-b9b5-4197-9243-e0aa1227435b_RETINA_PORTRAIT_16_9.jpg",
+  "url": "https://www.ticketmaster.com/broadway-does-punk-silver-spring-maryland-01-31-2027/event/1500656DC8A1B48C",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "The Atlantis",
+  "date": "2027-02-01",
+  "time": "18:30",
+  "title": "Bella Poarch Presents Picnic at the Cemetery Tour",
+  "img": "https://s1.ticketm.net/dam/a/d51/e5ce41a1-ce73-42ef-8c6b-4e9f6eba3d51_RETINA_PORTRAIT_16_9.jpg",
+  "url": "https://www.ticketmaster.com/bella-poarch-presents-picnic-at-the-washington-district-of-columbia-02-01-2027/event/15006542AB5BD24C",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "Capital One Arena",
+  "date": "2027-02-02",
+  "time": "18:00",
+  "title": "Capitals vs Jets (Alex Tuch Designed Hat Giveaway)",
+  "img": "https://s1.ticketm.net/dam/a/6d4/978a6614-e05a-4ca0-a6bb-b4da3eadb6d4_RETINA_PORTRAIT_16_9.jpg",
+  "url": "https://www.ticketmaster.com/capitals-vs-jets-alex-tuch-designed-washington-district-of-columbia-02-02-2027/event/150064F03601E5DD",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "Capital One Arena",
+  "date": "2027-02-02",
+  "time": "18:00",
+  "title": "Washington Capitals VIP Tickets: 02/02/27",
+  "img": "https://s1.ticketm.net/dam/a/6d4/978a6614-e05a-4ca0-a6bb-b4da3eadb6d4_RETINA_PORTRAIT_16_9.jpg",
+  "url": "https://www.gofevo.com/event/Capitals25220260109-1415010124",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "The Atlantis",
+  "date": "2027-02-02",
+  "time": "18:30",
+  "title": "Marian Hill ACT TWO: THE TOUR",
+  "img": "https://s1.ticketm.net/dam/a/3ab/c55afe05-b439-42c5-a3de-6fc592c483ab_RETINA_PORTRAIT_3_2.jpg",
+  "url": "https://www.ticketmaster.com/marian-hill-act-two-the-tour-washington-district-of-columbia-02-02-2027/event/15006524DC9C2D34",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "The Sage",
+  "date": "2027-02-02",
+  "time": "19:00",
+  "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+  "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk67Y",
+  "source": "ticketmaster"
+ },
+ {
+  "venue": "The National Theatre",
+  "date": "2027-02-02",
+  "time": "19:00",
+  "title": "Hamilton",
+  "img": "https://s1.ticketm.net/dam/a/d7a/6ffed4d3-61d3-44c3-8e63-cc776582fd7a_RETINA_PORTRAIT_3_2.jpg",
+  "url": "https://www.ticketmaster.com/hamilton-washington-district-of-columbia-02-02-2027/event/Z1r9uZrrZCuZ1AvPMvP",
   "source": "ticketmaster"
  }
 ]
